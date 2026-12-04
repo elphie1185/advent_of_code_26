@@ -23,7 +23,6 @@ distance_traveled = calculate_distance(program, waypoints)
 print(distance_traveled)
 
 # Order program by index
-
 program_distances = [{"target": target, "indices": waypoints.index(target, 1)} for target in program]
 sorted_program_distances = sorted(program_distances, key=lambda x: x["indices"], reverse=True)
 new_program = [sorted_distance["target"] for sorted_distance in sorted_program_distances]
